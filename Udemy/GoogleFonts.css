@@ -1,0 +1,14 @@
+body {
+    font-family: Pinyon Script, cursive;
+    font-size: 20px;
+}
+main {
+    width: 60%;
+    margin: 0 auto;
+}
+h1 {
+    font-weight: 200;
+}
+h1,h2,h3 {
+    font-family: Roboto, sans-serif;
+}

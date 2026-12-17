@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Race Register <Form></Form></title>
+</head>
+<body>
+    <p>
+        <h1>Race Registration!</h1>
+        <form action="/dummy">
+            <div>
+                <label for="fname">First Name: </label>
+                <input type="text" name="first_name" id="fname" required>
+    
+                <label for="lname">Last Name</label>
+                <input type="text" name="last_name" id="lname">
+            </div>
+            <p>Select a Race:<br>
+                <br>
+                <input type="radio" name="race" value="Fun5k" id="1st">
+                <label for="1st">Fun Run 5k</label>
+                <br>
+                <input type="radio" name="race" value="halfMarathon" id="2nd">
+                <label for="2nd">Half Marathon</label>
+                <br>
+                <input type="radio" name="race" value="FullMarathon" id="3rd">
+                <label for="3rd">Full Marathon</label>
+            </p>
+            <div>
+                <label for="email">Email:</label>
+                <input type="email" name="email" id="email" required>
+
+                <label for="password">Password</label>
+                <input type="password" name="password" id="password" required>
+                <br>
+                <div>
+                <label for="agegrp">Select age group: </label>
+                    <select name="ageGrp" id="agregrp">
+                        <option value="young">under 18</option>
+                        <option value="ya" selected>18-30</option>
+                        <option value="adults">30-50</option>
+                        <option value="seniors">50+</option>
+                    </select>
+                </div>
+            </div>
+            <button>Register!</button>
+        </form>
+    </p>
+</body>
+</html>
